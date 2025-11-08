@@ -1,0 +1,204 @@
+{
+    "Products":[
+        {
+            "id":1,
+            "Price":270,
+            "title":"Good product",
+            "image":"image/MVT0591_C_01.webp"
+        },
+        {
+            "id":2,
+            "Price":250,
+            "title":"Good product",
+            "image":"image/MVT0591_A_02.webp"
+        },
+        {
+            "id":3,
+            "Price":199,
+            "title":"Good product",
+            "image":"image/MVT0591_B_03.webp"
+        },
+        {
+            "id":4,
+            "Price":240,
+            "title":"Good product",
+            "image":"image/MVT0591_A_02.webp"
+        },
+        {
+            "id":5,
+            "Price":210,
+            "title":"Good product",
+            "image":"image/MVT0576_A_05.webp"
+        },
+        {
+            "id":6,
+            "Price":230,
+            "title":"Good product",
+            "image":"image/MVT0591_C_01.webp"
+        },
+        {
+            "id":7,
+            "Price":300,
+            "title":"Good product",
+            "image":"image/MVT0552_ABSTRAL_D_07.webp"
+        },
+        {
+            "id":8,
+            "Price":290,
+            "title":"Good product",
+            "image":"image/MVT0532_B_06.webp"
+        }
+        
+    ],
+    "T_shirt":[
+        {
+            "id":1,
+            "Price":27,
+            "title":"Good product",
+            "image":"image/T-shirt-1.webp"
+        },
+        {
+            "id":2,
+            "Price":25,
+            "title":"Good product",
+            "image":"image/T-shirt-2.webp"
+        },
+        {
+            "id":3,
+            "Price":19,
+            "title":"Good product",
+            "image":"image/T-shirt-3.webp"
+        },
+        {
+            "id":4,
+            "Price":24,
+            "title":"Good product",
+            "image":"image/T-shirt-4.webp"
+        },
+        {
+            "id":5,
+            "Price":210,
+            "title":"Good product",
+            "image":"image/T-shirt-5.webp"
+        },
+        {
+            "id":6,
+            "Price":23,
+            "title":"Good product",
+            "image":"image/T-shirt-6.webp"
+        },
+        {
+            "id":7,
+            "Price":30,
+            "title":"Good product",
+            "image":"image/T-shirt-7.webp"
+        },
+        {
+            "id":8,
+            "Price":29,
+            "title":"Good product",
+            "image":"image/T-shirt-8.webp"
+        }
+    ],
+    "Jeans":[
+        {
+            "id":1,
+            "Price":27,
+            "title":"Good product",
+            "image":"image/jeans-2.webp"
+        },
+        {
+            "id":2,
+            "Price":25,
+            "title":"Good product",
+            "image":"image/jeans-2.webp"
+        },
+        {
+            "id":3,
+            "Price":19,
+            "title":"Good product",
+            "image":"image/jeans-4.jpg"
+        },
+        {
+            "id":4,
+            "Price":24,
+            "title":"Good product",
+            "image":"image/jeans-3.jpg"
+        },
+        {
+            "id":5,
+            "Price":21,
+            "title":"Good product",
+            "image":"image/jeans-5.webp"
+        },
+        {
+            "id":6,
+            "Price":23,
+            "title":"Good product",
+            "image":"image/jeans-6.jpg"
+        },
+        {
+            "id":7,
+            "Price":30,
+            "title":"Good product",
+            "image":"image/jeans-7.webp"
+        },
+        {
+            "id":8,
+            "Price":29,
+            "title":"Good product",
+            "image":"image/jeans-8.webp"
+        }
+    ],
+    "Shoes":[
+        {
+            "id":1,
+            "Price":270,
+            "title":"Good product",
+            "image":"image/shoes-1.webp"
+        },
+        {
+            "id":2,
+            "Price":250,
+            "title":"Good product",
+            "image":"image/shoes-2.webp"
+        },
+        {
+            "id":3,
+            "Price":199,
+            "title":"Good product",
+            "image":"image/shoes-3.webp"
+        },
+        {
+            "id":4,
+            "Price":240,
+            "title":"Good product",
+            "image":"image/shoes-4.webp"
+        },
+        {
+            "id":5,
+            "Price":210,
+            "title":"Good product",
+            "image":"image/shoes-5.webp"
+        },
+        {
+            "id":6,
+            "Price":230,
+            "title":"Good product",
+            "image":"image/shoes-6.webp"
+        },
+        {
+            "id":7,
+            "Price":300,
+            "title":"Good product",
+            "image":"image/shoes-7.webp"
+        },
+        {
+            "id":8,
+            "Price":290,
+            "title":"Good product",
+            "image":"image/shoes-8.webp"
+        }
+        
+    ]
+}

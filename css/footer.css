@@ -1,0 +1,103 @@
+  nav{
+        
+        background-color:rgb(46, 68, 109);
+       
+
+    }
+    h3{
+        text-shadow: 2px 2px 2px;
+        color: rgb(47, 47, 56);
+    }
+    .footer{
+        background-color:black;
+        margin-top: 20px;
+       
+        
+        
+    }
+    .section3{
+       width: 100%;
+    
+       display: flex;
+       gap: 30px;
+    } 
+    .header h1{
+       width: 100%;
+       height: 0px5;
+       align-items: center;
+
+   }
+   .section3 .header h1{
+       font-size: 30px;
+       padding: 15px;
+       color: red;
+   }
+   .section3 .header a{
+       font-size: 20px;
+       margin: 15px;
+       color:white;
+       text-decoration: none;
+    }
+    .section3 .header i{
+        color:white;
+        font-size: 20px;
+    }
+    .section3 .about h1{
+       font-size:30px;
+       color: red;
+       padding: 15px;
+    }
+    .section3 .about p{
+       font-size: 20px;
+        color: white;
+    }
+   .communicate h1{
+        font-size: 30px;
+        padding: 15px;
+        color: red;
+    }
+    .communicate p{
+         font-size: 20px;
+         color:white;
+    }
+    .follow h1{
+         color: red;
+        font-size: 30px;
+         padding: 15px;
+    }
+    .follow a{
+         display: flex;
+        flex-direction: column;
+        color: white;
+        font-size: 20px;
+        text-decoration: none;
+    }
+    .facebook i{
+        color: blue;
+    }
+    .follow i{
+    
+       font-size: 30px;
+    }
+    .facebook{
+        display: flex;
+    }
+    .tiktok i{
+         color:white;
+    }
+    .tiktok{
+         display: flex;
+    }
+    .youtube i{
+        color:red;
+    }
+    .youtube{
+         display: flex;
+    }
+   .telegram i{
+         color:deepskyblue;
+    }
+    .telegram{
+         display: flex;
+    }
+    

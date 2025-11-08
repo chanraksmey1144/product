@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>fadeIn, fadeOut, fadeToggle Example</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    #box {
+      width: 150px;
+      height: 150px;
+      background-color: #4caf50;
+      display: none; /* Start hidden */
+      margin-top: 10px;
+    }
+
+    button {
+      margin: 5px;
+      padding: 8px 15px;
+      color: tomato;
+      background-color: blue;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>jQuery Fade Example</h2>
+  <div id="box"></div>
+
+  <button id="btnFadeIn">Fade In</button>
+  <button id="btnFadeOut">Fade Out</button>
+  <button id="btnFadeToggle">Fade Toggle</button>
+
+  <div id="box"></div>
+
+  <script>
+    $(document).ready(function() {
+
+    //show
+      $("#btnFadeIn").click(function() {
+        $("#box").fadeIn(1000);  // 1 second fade in
+
+      });
+
+    //hide
+      $("#btnFadeOut").click(function() {
+        $("#box").fadeOut(1000); // 1 second fade out
+      });
+
+    //show and hide
+      $("#btnFadeToggle").click(function() {
+        $("#box").fadeToggle(1000); // toggle fade in/out
+      });
+    });
+  </script>
+
+</body>
+</html>

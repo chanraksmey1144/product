@@ -1,0 +1,123 @@
+ body{
+        background-color:rgb(153, 152, 155);
+        font-weight: bold;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        display: flex;
+    }
+    #profileForm{
+        width: 100%;
+        background-color: steelblue;
+        box-shadow: 2px 2px 10px black;
+        color: white;
+        font-weight: bold;
+        max-width: 600px;
+        margin: auto;
+    }
+    h1, h2{
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 5px black;
+        margin-bottom: 10px;
+        text-align: center;
+
+    }
+    .form-control{
+        border: 2px solid black;
+        font-weight: bold;
+        box-shadow: 2px 2px 5px black;
+        font-size: 20px;
+        margin: 5px;
+        cursor: pointer;
+
+    }
+    .btn{
+        font-weight: bold;
+        font-size: 20px;
+        margin: 5px;
+        border: 2px solid black;
+        box-shadow: 2px 2px 5px black;
+        gap: 20px;
+        cursor: pointer;
+
+    }
+    .btn:hover{
+        background-color: black;
+        color: white;
+        transition: 0.5s;
+        box-shadow: 2px 2px 10px black;
+    }
+    h4{
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 5px black;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .alert{
+        font-weight: bold;
+        font-size: 18px;
+        box-shadow: 2px 2px 5px black;
+        margin: 5px;
+        cursor: pointer;
+    }
+    .alert:hover{
+        box-shadow: 2px 2px 10px black;
+        transition: 0.5s;
+        background-color: black;
+        color: white;
+
+    }
+    #displayResult{
+        max-width: 600px;
+        margin: auto;
+        margin-top: 20px;
+        padding: 10px;
+        background-color: steelblue;
+        box-shadow: 2px 2px 10px black;
+        border-radius: 5px;
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+        min-height: 100px;
+        width: 100%;
+        height: auto;
+
+    }
+    h2{
+        margin-left: 10px;
+        margin-right: 10px;
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        top: 30px;
+        font-size: 35px;
+    }
+    svg{
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+    .mb-2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        gap: 10px;
+        font-size: 30px;
+        font-weight: bold;
+        position: relative;
+        width: 100%;
+        
+    }
+    .svg{
+        position: absolute;
+        color: white;
+        margin-top: 38%;
+        margin-left: 85%;
+        cursor: pointer;
+        z-index: 1;
+
+    }
